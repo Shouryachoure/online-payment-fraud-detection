@@ -1,0 +1,209 @@
+{
+  "model_name": "Random Forest",
+  "model_version": "1.0.0",
+  "training_date": "2026-08-20 12:49:51",
+  "training_samples": 260828,
+  "test_samples": 65208,
+  "metrics": {
+    "Precision": 1.0,
+    "Recall": 0.9736842105263158,
+    "F1-Score": 0.9866666666666667,
+    "ROC-AUC": 0.985631708164073,
+    "PR-AUC": 0.9737725881952287,
+    "ConfusionMatrix": [
+      [
+        65170,
+        0
+      ],
+      [
+        1,
+        37
+      ]
+    ]
+  },
+  "all_model_comparison": {
+    "Logistic Regression": {
+      "Precision": 0.00572202981478693,
+      "Recall": 1.0,
+      "F1-Score": 0.011378948944452762,
+      "ROC-AUC": 0.9911591545997108,
+      "PR-AUC": 0.42559482306172264,
+      "ConfusionMatrix": [
+        [
+          58567,
+          6603
+        ],
+        [
+          0,
+          38
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "Precision": 0.5441176470588235,
+      "Recall": 0.9736842105263158,
+      "F1-Score": 0.6981132075471698,
+      "ROC-AUC": 0.9868283759883061,
+      "PR-AUC": 0.9680396866725692,
+      "ConfusionMatrix": [
+        [
+          65139,
+          31
+        ],
+        [
+          1,
+          37
+        ]
+      ]
+    },
+    "Extra Trees": {
+      "Precision": 0.006795224977043159,
+      "Recall": 0.9736842105263158,
+      "F1-Score": 0.013496261170891848,
+      "ROC-AUC": 0.9837469613884334,
+      "PR-AUC": 0.29016465083247805,
+      "ConfusionMatrix": [
+        [
+          59762,
+          5408
+        ],
+        [
+          1,
+          37
+        ]
+      ]
+    },
+    "Random Forest": {
+      "Precision": 1.0,
+      "Recall": 0.9736842105263158,
+      "F1-Score": 0.9866666666666667,
+      "ROC-AUC": 0.985631708164073,
+      "PR-AUC": 0.9737725881952287,
+      "ConfusionMatrix": [
+        [
+          65170,
+          0
+        ],
+        [
+          1,
+          37
+        ]
+      ]
+    },
+    "XGBoost": {
+      "Precision": 0.4065934065934066,
+      "Recall": 0.9736842105263158,
+      "F1-Score": 0.5736434108527132,
+      "ROC-AUC": 0.9988588549784773,
+      "PR-AUC": 0.9740616165889922,
+      "ConfusionMatrix": [
+        [
+          65116,
+          54
+        ],
+        [
+          1,
+          37
+        ]
+      ]
+    }
+  },
+  "feature_columns": [
+    "step",
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "hour_of_day",
+    "balance_diff_orig",
+    "balance_diff_dest",
+    "amount_to_oldbalance_orig",
+    "is_merchant_dest",
+    "type_CASH_IN",
+    "type_CASH_OUT",
+    "type_DEBIT",
+    "type_PAYMENT",
+    "type_TRANSFER"
+  ],
+  "feature_importances": {
+    "step": 0.042223731278332496,
+    "amount": 0.01499710605664479,
+    "oldbalanceOrg": 0.02776633869870451,
+    "newbalanceOrig": 0.09854006380251361,
+    "oldbalanceDest": 0.029395023111455816,
+    "newbalanceDest": 0.023285458829281916,
+    "hour_of_day": 0.028605174095219017,
+    "balance_diff_orig": 0.2343119157774531,
+    "balance_diff_dest": 0.01248438125498321,
+    "amount_to_oldbalance_orig": 0.30886361475303153,
+    "is_merchant_dest": 0.06463238267145065,
+    "type_CASH_IN": 0.02616183538092376,
+    "type_CASH_OUT": 0.017489270686839788,
+    "type_DEBIT": 0.0004301973108370817,
+    "type_PAYMENT": 0.04728422536728042,
+    "type_TRANSFER": 0.023529280925048406
+  },
+  "threshold_analysis": [
+    {
+      "threshold": 0.2,
+      "precision": 0.6491,
+      "recall": 0.9737,
+      "f1_score": 0.7789,
+      "false_negatives": 1,
+      "false_positives": 20
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.925,
+      "recall": 0.9737,
+      "f1_score": 0.9487,
+      "false_negatives": 1,
+      "false_positives": 3
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.9487,
+      "recall": 0.9737,
+      "f1_score": 0.961,
+      "false_negatives": 1,
+      "false_positives": 2
+    },
+    {
+      "threshold": 0.5,
+      "precision": 1.0,
+      "recall": 0.9737,
+      "f1_score": 0.9867,
+      "false_negatives": 1,
+      "false_positives": 0
+    },
+    {
+      "threshold": 0.6,
+      "precision": 1.0,
+      "recall": 0.9211,
+      "f1_score": 0.9589,
+      "false_negatives": 3,
+      "false_positives": 0
+    },
+    {
+      "threshold": 0.7,
+      "precision": 1.0,
+      "recall": 0.9211,
+      "f1_score": 0.9589,
+      "false_negatives": 3,
+      "false_positives": 0
+    },
+    {
+      "threshold": 0.8,
+      "precision": 1.0,
+      "recall": 0.9211,
+      "f1_score": 0.9589,
+      "false_negatives": 3,
+      "false_positives": 0
+    }
+  ],
+  "risk_thresholds": {
+    "low": 0.3,
+    "high": 0.7
+  }
+}
